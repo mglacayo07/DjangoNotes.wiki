@@ -1,7 +1,7 @@
 # Wiki Django
 Todo el material son las notas personales tomadas del curso en Udemy Curso Práctico de Django: Desarrollo Web Backend con Python impartido por Héctor Costa Guzmán. Si quieres el contenido completo te recomiendo tomar el curso.
 # Tabla de contenido
-* Introducción [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n)
-* Qué es Django [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Qu%C3%A9-es-Django)
-* Requisitos previos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Requisitos-previos). Puedes omitir esta página si ya tienes instalado Django
-* Pipenv [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Pipenv)
+1. Introducción [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n)
+2. Qué es Django [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Qu%C3%A9-es-Django)
+3. Requisitos previos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Requisitos-previos). Puedes omitir esta página si ya tienes instalado Django
+4. Pipenv [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Pipenv)
