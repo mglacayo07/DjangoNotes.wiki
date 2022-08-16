@@ -1,0 +1,4 @@
+# Wiki Django
+Todo el material son las notas personales tomadas del curso en Udemy Curso Práctico de Django: Desarrollo Web Backend con Python impartido por Héctor Costa Guzmán. Si quieres el contenido completo te recomiendo tomar el curso.
+# Tabla de contenido
+* Introducción [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n)
