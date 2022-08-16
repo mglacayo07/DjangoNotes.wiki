@@ -4,3 +4,4 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 * Introducción [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n)
 * Qué es Django [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Qu%C3%A9-es-Django)
 * Requisitos previos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Requisitos-previos). Puedes omitir esta página si ya tienes instalado Django
+* Pipenv [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Pipenv)
