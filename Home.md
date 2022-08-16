@@ -7,3 +7,4 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 4. Pipenv [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Pipenv)
 5. Primer proyecto con Pipenv [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Primer-proyecto-con-Pipenv)
 6. Configurando el primer proyecto [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Configurando-el-primer-proyecto)
+7. Primera App[Core] Vistas [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Primera-App%5BCore%5D-Vistas)
