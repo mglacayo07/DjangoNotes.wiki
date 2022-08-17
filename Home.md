@@ -13,3 +13,4 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 10. Template Tag {% url %} [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tag-%7B%25-url-%25%7D)
 11. Template Tag [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags)
 12. Uniendo el Frontend con el Backend [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Uniendo-el-Frontend-con-el-Backend)
+13. Segunda App[Portfolio] Modelos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Segunda-App-%5BPortfolio%5D-Modelos)
