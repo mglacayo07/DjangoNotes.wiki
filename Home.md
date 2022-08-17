@@ -17,3 +17,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 13. Segunda App[Portfolio] Modelos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Segunda-App-%5BPortfolio%5D-Modelos)
 14. Panel Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Panel-administrador)
 15. Personalizando el administrador I [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(1))
+16. El patrón MVT: Modelo-Vista- Template [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/El-patr%C3%B3n-MVT:-Modelo-Vista-Template)
+
+## ANEXOS
+1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
