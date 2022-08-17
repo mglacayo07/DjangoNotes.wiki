@@ -9,4 +9,4 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 6. Configurando el primer proyecto [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Configurando-el-primer-proyecto)
 7. Primera App[Core] Vistas [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Primera-App%5BCore%5D-Vistas)
 8. Introducción a las plantillas: Templates [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n-a-las-plantillas:-Templates)
-9. Utilizando la herencia en nuestras plantillas [click aquí]()
+9. Utilizando la herencia en nuestras plantillas [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Utilizando-la-herencia-en-nuestras-plantillas)
