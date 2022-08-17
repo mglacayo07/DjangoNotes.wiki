@@ -12,3 +12,5 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 9. Utilizando la herencia en nuestras plantillas [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Utilizando-la-herencia-en-nuestras-plantillas)
 10. Template Tag {% url %} [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tag-%7B%25-url-%25%7D)
 11. Template Tag [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags)
+12. Uniendo el Frontend con el Backend [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Uniendo-el-Frontend-con-el-Backend)
+13. Creando la cabecera dinámica [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Creando-la-cabecera-din%C3%A1mica)
