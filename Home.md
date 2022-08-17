@@ -15,3 +15,5 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 12. Tipos de campos y sus opciones [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Tipos-de-Campos-y-sus-opciones)
 12. Uniendo el Frontend con el Backend [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Uniendo-el-Frontend-con-el-Backend)
 13. Segunda App[Portfolio] Modelos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Segunda-App-%5BPortfolio%5D-Modelos)
+14. Panel Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Panel-administrador)
+15. Personalizando el administrador [click aquí]()
