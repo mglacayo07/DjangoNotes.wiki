@@ -1,0 +1,39 @@
+## Modelos
+0. Accedemos a nuestro entorno virtual
+```
+   $ pipenv shell
+```
+1. Creamos una nueva app con el comando
+```
+   $ python manage.py startapp portfolio
+```
+2. Abrimos nuestro archivo models.py que es donde se definen las clases del modelo y se enlazan a la base de datos.
+```python
+from django.db import models
+
+
+class Project(models.Model):
+    title = models.CharField()  # Campo de caracteres
+    decription = models.TextField()  # Campo de texto
+    image = models.ImageField()  # Campo de imagenes
+    created = models.DateTimeField(auto_now_add=True)  # Se ejecuna la primera vez que se crea
+    updated = models.DateTimeField(auto_now=True)  # Se ejecuata cada que se actualiza una instancia
+```
+3. Agregamos al archivo de settings.py nuestra nueva app para poder utilizarla
+``` python
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'core',
+    'portfolio',
+]
+```
+4. Migramos nuestra app con los siguientes comandos
+```python
+   $ python manage.py makemigrations portfolio  # Indica que hay cambios en el modelo y hace que django cree un backup del modelo actual
+   $ python manage.py migrate portfolio  # Aplica los cambios en la base de datos
+```
