@@ -8,7 +8,7 @@ Django nos permite crear una plantilla base con el código que se estará repiti
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi web personal</title>
+    <title>{% block title %}{% endblock %}Mi web personal</title>
 </head>
 <body>
     <!-- Cabecera y menu -->
@@ -27,5 +27,13 @@ Django nos permite crear una plantilla base con el código que se estará repiti
 ```
 3. Agregar el template tag _extends_ para heredar el código en el archivo html5 en el que se desea heredar el código base. De igual manera agregar el tag _block_ con el contenido que desea desplegar dentro de esa sección
 ```jinja2
+{% extends 'core/base.html' %}
+{% block title %}Acerca de | {% endblock %}
+
+{% block content %}
+<h2>Acerca de</h2>
+
+<p>Me llamo Maria y soy programadora</p>
+{% endblock %}
 
 ```
