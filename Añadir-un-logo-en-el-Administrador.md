@@ -31,7 +31,7 @@ STATICFILES_DIRS = [
 ```
 5. Dentro de la carpeta templates que agregamos en el punto 1 creamos una nueva capeta llamada admin
 6. Dentro de esta nueva carpeta agregamos un archivo con nombre _base_site.html_ con el siguiente código
-```python
+```jinja2
 {% extends "admin/base.html" %}
 
 {% load static %}
