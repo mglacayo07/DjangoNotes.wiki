@@ -55,8 +55,10 @@ from django.conf import settings
 if settings.DEBUG:
     from django.conf.urls.static import static
     urlpatterns += static(settings.MEDIA_URL,document_root=settings.MEDIA_ROOT)
+```
 
 ## Created, Updated
+
 Para hacer que created y updated puedan aparecer en la vista administrativa es necesario poner la siguiente configuración en el _admin.py_ de la app en cuestion.
 ```python
 from django.contrib import admin
