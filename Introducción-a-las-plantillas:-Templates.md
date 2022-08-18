@@ -15,3 +15,23 @@ INSTALLED_APPS = [
 ]
 #...
 ```
+3. Crear en nuestro archivo de urls.py de la app el endpoint de la vista
+```python 
+from django.shortcuts import render, HttpResponse
+
+
+def home(request):
+    return render(request, "core/home.html")
+```
+4. Exportar nuestra url en el archivo del fichero principal _urls.py_
+```python 
+from django.contrib import admin
+from django.urls import path
+from core import views as core_views
+
+urlpatterns = [
+    path('',core_views.home),
+    path('admin/', admin.site.urls),
+]
+```
+
