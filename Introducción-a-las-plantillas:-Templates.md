@@ -35,3 +35,25 @@ urlpatterns = [
 ]
 ```
 
+## Organizando mejor nuestras urls
+
+1. Crea un archivo llamado urls.py dentro de cada una de tus apps del proyecto
+2. Escribe el siguiente código dentro del archivo urls.py
+``` python
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('',views.home,name="home"),
+]
+```
+3. Finalmente exportamos nuestras urls de la app en el fichero principal del proyecto _urls.py_
+``` python
+from django.contrib import admin
+from django.urls import path, include
+
+urlpatterns = [
+    path('', include('core.urls')),
+    path('admin/', admin.site.urls),
+]
+``` 
