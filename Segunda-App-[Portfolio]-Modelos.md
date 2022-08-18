@@ -37,3 +37,13 @@ INSTALLED_APPS = [
    $ python manage.py makemigrations portfolio  # Indica que hay cambios en el modelo y hace que django cree un backup del modelo actual
    $ python manage.py migrate portfolio  # Aplica los cambios en la base de datos
 ```
+## Media
+Para guardar los archivos de una app dentro de un fichero de la misma app debemos hacer lo siguiente.
+1. Crear el fichero media sobre la raiz del proyecto.
+2. Crear un fichero dentro de media con el nombre de nuestro proyecto (portfolio).
+3. Configurar en _settings.py_ la dirección de donde debe tomar la media. Agregar el siguiente código.
+```python
+# Media files
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media/'
+```
