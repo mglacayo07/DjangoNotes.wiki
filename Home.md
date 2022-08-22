@@ -23,5 +23,6 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 19. Personalizando el administrador II [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(2))
 29. Creando Vistas con PK y agregando nombres específicos a Many to Many [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Creando-Vistas-con-PK-(primary-key))
 30. Procesador de Contexto [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Procesador-de-Contexto)
+31. Template Tags propios [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags-propios)
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
