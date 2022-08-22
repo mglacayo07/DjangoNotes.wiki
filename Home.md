@@ -21,6 +21,6 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 17. Template Tags como Filtros [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags-como-Filtros)
 18. Relaciones en el Modelo [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Relaciones-en-el-Modelo)
 19. Personalizando el administrador II [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(2))
-29. Creando Vistas con PK y agregando nombres específicos a Many to Many[click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Creando-Vistas-con-PK-(primary-key))
+29. Creando Vistas con PK y agregando nombres específicos a Many to Many [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Creando-Vistas-con-PK-(primary-key))
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
