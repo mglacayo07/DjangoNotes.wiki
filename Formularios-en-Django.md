@@ -2,6 +2,7 @@
 Django también nos permite manejar los formularios de manera dinámica. Con los siguientes pasos podrás realizar un formulario creado por Django<br>
 * Documentación oficial Django Formularios [click aquí](https://docs.djangoproject.com/en/4.1/topics/forms/)<br>
 * Documentación oficial Django Campos para formularios [click aquí](https://docs.djangoproject.com/en/4.1/ref/forms/fields/#built-in-field-classes)
+* Documentación oficial Django Renderizar fomularios de manera manual [click aquí](https://docs.djangoproject.com/en/4.1/topics/forms/#rendering-fields-manually)
 ## Crear Formulario con Django
 1. Crear un fichero llamado _forms.py_ sobre el directorio de nuestra app.
 2. Crear una clase con las información de nuestro formulario.
@@ -76,4 +77,68 @@ def contact(request):
             # Suponemos que salio bien
             return redirect(reverse('contact')+'?ok')  # Eso es como hacer un {% url nombre %} para no tener el url fijo
     return render(request, "contact/contact.html",kw)
+```
+## Dando formato al formulario
+Documentación oficial Django para renderizar fomularios de manera manual [click aquí](https://docs.djangoproject.com/en/4.1/topics/forms/#rendering-fields-manually)<br>
+En _forms.py_
+```python
+from django import forms
+
+
+class ContactForms(forms.Form):
+    name = forms.CharField(label="Nombre", required=True, 
+                           widget=forms.TextInput(
+                               attrs={
+                                   'class':'form-control',
+                                   'placeholder':"Escribe tu nombre"
+                               }
+                           ),
+                           min_length=3)
+    email = forms.EmailField(label="Correo electrónico", required=True, 
+                             widget=forms.EmailInput(
+                                 attrs={
+                                     'class':'form-control',
+                                     'placeholder':"Escribe tu correo electrónico"
+                                 }
+                             ), 
+                             max_length=100)
+    content = forms.CharField(label="Contenido", required=True, 
+                              widget=forms.Textarea(
+                                  attrs={
+                                      'class':'form-control',
+                                      'rows':3,
+                                      'placeholder':"Escribe tu mensaje"
+                                  }
+                              ), 
+                              min_length=10, max_length=100)
+```
+En contact.html
+```jinja2
+<form method="POST" action="">
+     {% csrf_token %}
+     <div class="form-group">
+          <label>Nombre *</label>
+          <div class="input-group">
+               {{ contact_form.name }}
+          </div>
+          {{ contact_form.name.errors }}
+     </div>
+     <div class="form-group">
+          <label>Email *</label>
+          <div class="input-group">
+               {{ contact_form.email }}
+          </div>
+          {{ contact_form.email.errors }}
+     </div>
+     <div class="form-group">
+          <label>Mensaje *</label>
+          <div class="input-group">
+               {{ contact_form.content }}
+          </div>
+               {{ contact_form.content.errors }}
+     </div>
+     <div class="text-center">
+           <input type="submit" class="btn btn-primary btn-block py-2" value="Enviar">
+     </div>
+</form>
 ```
