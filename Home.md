@@ -28,6 +28,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 25. Personalizando el administrador III - Ckeditor [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(3)-%7C-CKEditor)
 26. Formularios en Django [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Formularios-en-Django)
 27. Enviando correos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Enviar-Correos)
-38. Personalizando el administrador IV - Gestión de Grupos y Usuarios[click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(4)-Gesti%C3%B3n-de-Grupos-y-Usuarios)
+28. Personalizando el administrador IV - Gestión de Grupos y Usuarios[click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(4)-Gesti%C3%B3n-de-Grupos-y-Usuarios)
+29. CBV: Vistas Basadas en Clases [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases)
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
