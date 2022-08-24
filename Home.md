@@ -29,6 +29,9 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 26. Formularios en Django [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Formularios-en-Django)
 27. Enviando correos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Enviar-Correos)
 28. Personalizando el administrador IV - Gestión de Grupos y Usuarios[click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(4)-Gesti%C3%B3n-de-Grupos-y-Usuarios)
-29. CBV: Vistas Basadas en Clases [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases)
+29. CBV: Vistas Basadas en Clases [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases) 
+* Template View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases#cambiar-vistas-de-funciones-a-vistas-de-clases)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/base/#django.views.generic.base.TemplateView)]
+* List View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases#listview)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-display/#django.views.generic.list.ListView)]
+30. Oro
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
