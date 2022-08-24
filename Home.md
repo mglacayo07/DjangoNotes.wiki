@@ -37,5 +37,6 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 30. Vista CRUD con CBV | Create View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Vista-CRUD-con-CBV-%7C-Create-View)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#django.views.generic.edit.CreateView)]
 31. Vista CRUD con CBV | Update View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Vista-CRUD-con-CBV-%7C-Update-View)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#django.views.generic.edit.UpdateView)]
 32. Vista CRUD con CBV | Delete View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Vista-CRUD-con-CBV-%7C-Delete-View)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#django.views.generic.edit.DeleteView)]
+33. Agregando formato a los formularios CBV [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Ckeditor-Widget-Custom-%7C-Formularios-con-Formato-CBV)
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
