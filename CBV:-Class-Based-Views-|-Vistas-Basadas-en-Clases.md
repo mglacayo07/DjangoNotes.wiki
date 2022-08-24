@@ -143,3 +143,49 @@ urlpatterns = [
       </div>
     {% endfor %}
 ```
+## DetailView
+Esta clase la podemos utilizar para ver el detallado de un solo objeto de un modelo. Documentación oficial [aquí](https://docs.djangoproject.com/en/4.0/ref/class-based-views/generic-display/#django.views.generic.detail.DetailView).
+1. Definir la clase de tipo Detail View _views.py_
+```python
+from .models import Page
+from django.views.generic.detail import DetailView
+
+
+class PageDetailView(DetailView):
+    model = Page
+
+```
+2. Definir las urls correctiamente en _urls.py_
+```python
+from .views import PageListView, PageDetailView
+
+urlpatterns = [
+    path('', PageListView.as_view(), name='pages'),
+    path('<int:pk>/<slug:page_slug>/', PageDetailView.as_view(), name='page'),
+]
+```
+Es importante que en el parametro se envie la primary key o el slug. En este ejemplo se envia la primary key y debe llamarse tal cuan pk
+3. **IMPORTANTE** El template que estará buscando el url será uno llamado _nombreDelModelo_detail.html_ en nuestro ejemplo se debe llamar _page_detail.html_
+4. **IMPORTANTE** dentro de nuestro archivo html es necesario que el objeto que contiene la lista se llame como el modelo en nuestro ejemplo se llamaria _page_. Así es como lo define Django a la hora de buscar el objeto en la vista.
+```jinja2
+{% extends 'core/base.html' %}
+{% load static %}
+{% block title %}{{page.title}}{% endblock %}
+{% block content %}
+<main role="main">
+  <div class="container">
+    <div class="row mt-3">
+      <div class="col-md-9 mx-auto">
+        <h2 class="section-heading mb-4">{{page.title}}</h2>
+        <div>
+          {{page.content|safe}}
+          {% if request.user.is_staff %}
+            <p><a href="#">Editar</a></p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}
+````
