@@ -79,3 +79,20 @@ En nuestro archivo _template.html_
 </div>
 {% endblock %}
 ```
+También podemos sobre escribir la función de la respuesta de la clase para enviar nuestros contextos.
+```python
+class HomePageView(TemplateView):
+    template_name = "core/home.html"
+
+    # def get_context_data(self, **kwargs):
+    #     context = super().get_context_data(**kwargs)
+    #     context['title'] = "Mi super Web Playground"
+    #     return context
+
+    # Este metodo sobre escribe la respuesta de si misma
+    def get(self,request, *args, **kwargs):
+        kw = {
+            'title': "Mi Super Web Playground"
+        }
+        return render(request,self.template_name, kw)
+```
