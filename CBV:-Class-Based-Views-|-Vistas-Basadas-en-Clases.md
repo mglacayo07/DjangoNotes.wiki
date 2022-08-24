@@ -17,6 +17,8 @@ class Vista():
 Su principal objetivo es ahorrar tiempo ya que podemos reutilizarlas y extenderlas.<br>
 Documentación que será de ayuda [click aquí](https://ccbv.co.uk/)
 
+* Templates Views [click aquí](https://docs.djangoproject.com/en/4.1/ref/class-based-views/base/#django.views.generic.base.TemplateView)
+* List Views [click aquí](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-display/#django.views.generic.list.ListView)
 
 ## Cambiar vistas de funciones a vistas de clases
 ### Vistas de funciones en views.py
@@ -95,4 +97,49 @@ class HomePageView(TemplateView):
             'title': "Mi Super Web Playground"
         }
         return render(request,self.template_name, kw)
+```
+## ListView
+Esta clase puede servir cuando se quiere regresar toda la información de un modelo.
+1. Definimos nuestra CBV en views.py
+```python
+from .models import Page
+from django.views.generic.list import ListView
+
+
+class PageListView(ListView):
+    model = Page
+    paginate_by = 100
+```
+2. Cambiamos en _urlws.py_ la manera de llamar la vista
+```python
+from django.urls import path
+from . import views
+from .views import PageListView
+
+urlpatterns = [
+    path('', PageListView.as_view(), name='pages'),
+    path('<int:page_id>/<slug:page_slug>/', views.page, name='page'),
+]
+```
+3. **IMPORTANTE** debemos llamar nuestro archivo html con el formato _nombreDelModelo_list.html_ en el ejemplo de estos pasos se llama _page_list.html_
+4. **IMPORTANTE** dentro de nuestro archivo html es necesario que el objeto que contiene la lista se llame _object_list_. Así es como lo define Django a la hora de buscar el objeto en la vista.
+```jinja2
+    {% for page in object_list %}
+      <div class="row mt-3">
+        <div class="col-md-9 mx-auto">
+          <h2 class="mb-4">{{page.title}}</h2>
+          <div>
+            <p>{{page.content|striptags|safe|truncatechars:"200"}}</p>
+            <p><a href="{% url 'page' page.id page.title|slugify %}">Leer más</a>
+              <!--
+              {% if request.user.is_staff %}
+                | <a href="#">Editar</a>
+                | <a href="#">Borrar</a>
+              {% endif %}
+              -->
+            </p>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
 ```
