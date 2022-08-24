@@ -53,3 +53,29 @@ urlpatterns = [
     path('sample/', SamplePageView.as_view(), name="sample"),
 ]
 ```
+### Enviando contexto a la vista
+En nuestro archivo _views.py_
+```python
+class HomePageView(TemplateView):
+    template_name = "core/home.html"
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['title'] = "Mi super Web Playground"
+        return context
+```
+
+En nuestro archivo _template.html_
+```jinja2
+{% extends 'core/base.html' %}
+{% load static %}
+{% block title %}Inicio{% endblock %}
+{% block content %}
+<div class="container">
+  <div style="padding-top:50px; text-align:center;">
+    <h1>{{ title }}</h1> <!-- ESTE ES EL CAMPO ENVIADO EN EL CONTEXTO -->
+    <p class="lead">CBV, autenticación, registros, perfiles y más</p>
+  </div>
+</div>
+{% endblock %}
+```
