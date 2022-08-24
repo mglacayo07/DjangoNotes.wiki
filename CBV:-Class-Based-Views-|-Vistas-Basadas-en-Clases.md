@@ -122,9 +122,9 @@ urlpatterns = [
 ]
 ```
 3. **IMPORTANTE** debemos llamar nuestro archivo html con el formato _nombreDelModelo_list.html_ en el ejemplo de estos pasos se llama _page_list.html_
-4. **IMPORTANTE** dentro de nuestro archivo html es necesario que el objeto que contiene la lista se llame _object_list_. Así es como lo define Django a la hora de buscar el objeto en la vista.
+4. **IMPORTANTE** dentro de nuestro archivo html es necesario que el objeto que contiene la lista se llame _object_list_ o _page_list_. Así es como lo define Django a la hora de buscar el objeto en la vista.
 ```jinja2
-    {% for page in object_list %}
+    {% for page in page_list %}  <!-- {% comment %}{% for page in object_list %}{% endcomment %} -->
       <div class="row mt-3">
         <div class="col-md-9 mx-auto">
           <h2 class="mb-4">{{page.title}}</h2>
