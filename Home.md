@@ -38,6 +38,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 31. Vista CRUD con CBV | Update View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Vista-CRUD-con-CBV-%7C-Update-View)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#django.views.generic.edit.UpdateView)]
 32. Vista CRUD con CBV | Delete View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Vista-CRUD-con-CBV-%7C-Delete-View)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#django.views.generic.edit.DeleteView)]
 33. Agregando formato a los formularios CBV [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Ckeditor-Widget-Custom-%7C-Formularios-con-Formato-CBV)
-34. Mixin [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Mixin-de-Identificaci%C3%B3n)
+34. Mixin [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Mixin-de-Identificaci%C3%B3n)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/mixins/)]
+35. Decoradores [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Decoradores)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/intro/#decorating-class-based-views)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
