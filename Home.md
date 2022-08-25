@@ -1,43 +1,43 @@
 # Wiki Django
 Todo el material son las notas personales tomadas del curso en Udemy Curso Práctico de Django: Desarrollo Web Backend con Python impartido por Héctor Costa Guzmán. Si quieres el contenido completo te recomiendo tomar el curso.
 # Tabla de contenido
-1. Introducción [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n)
-2. Qué es Django [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Qu%C3%A9-es-Django)
-3. Requisitos previos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Requisitos-previos). Puedes omitir esta página si ya tienes instalado Django
-4. Pipenv [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Pipenv)
-5. Primer proyecto con Pipenv [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Primer-proyecto-con-Pipenv)
-6. Configurando el primer proyecto [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Configurando-el-primer-proyecto)
-7. Primera App[Core] Vistas [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Primera-App%5BCore%5D-Vistas)
-8. Introducción a las plantillas: Templates [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n-a-las-plantillas:-Templates)
-9. Utilizando la herencia en nuestras plantillas [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Utilizando-la-herencia-en-nuestras-plantillas)
-10. Template Tag {% url %} [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tag-%7B%25-url-%25%7D)
-11. Template Tag [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags)
-12. Tipos de campos y sus opciones [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Tipos-de-Campos-y-sus-opciones)
-13. Uniendo el Frontend con el Backend [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Uniendo-el-Frontend-con-el-Backend)
-14. Segunda App[Portfolio] Modelos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Segunda-App-%5BPortfolio%5D-Modelos)
-15. Panel Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Panel-administrador)
-16. Personalizando el administrador I - Nombres en español[click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(1))
-17. El patrón MVT: Modelo-Vista- Template [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/El-patr%C3%B3n-MVT:-Modelo-Vista-Template)
-18. Template Tags como Filtros [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags-como-Filtros)
-19. Relaciones en el Modelo [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Relaciones-en-el-Modelo)
-20. Personalizando el administrador II - Filtros [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(2))
-21. Creando Vistas con PK y agregando nombres específicos a Many to Many [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Creando-Vistas-con-PK-(primary-key))
-22. Procesador de Contexto [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Procesador-de-Contexto)
-23. Template Tags propios [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags-propios)
-24. Orden y edición directa de páginas [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Ordenaci%C3%B3n-y-edici%C3%B3n-directa-de-p%C3%A1ginas)
-25. Personalizando el administrador III - Ckeditor [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(3)-%7C-CKEditor)
-26. Formularios en Django [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Formularios-en-Django)
-27. Enviando correos [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Enviar-Correos)
-28. Personalizando el administrador IV - Gestión de Grupos y Usuarios[click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(4)-Gesti%C3%B3n-de-Grupos-y-Usuarios)
-29. CBV: Vistas Basadas en Clases [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases) 
-* Documentación CBV [click aquí](https://ccbv.co.uk/)
+1. Introducción [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n)]
+2. Qué es Django [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Qu%C3%A9-es-Django)]
+3. Requisitos previos [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Requisitos-previos)]. Puedes omitir esta página si ya tienes instalado Django
+4. Pipenv [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Pipenv)]
+5. Primer proyecto con Pipenv [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Primer-proyecto-con-Pipenv)]
+6. Configurando el primer proyecto [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Configurando-el-primer-proyecto)]
+7. Primera App[Core] Vistas [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Primera-App%5BCore%5D-Vistas)]
+8. Introducción a las plantillas: Templates [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n-a-las-plantillas:-Templates)]
+9. Utilizando la herencia en nuestras plantillas [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Utilizando-la-herencia-en-nuestras-plantillas)]
+10. Template Tag {% url %} [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tag-%7B%25-url-%25%7D)]
+11. Template Tag [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags)]
+12. Tipos de campos y sus opciones [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Tipos-de-Campos-y-sus-opciones)]
+13. Uniendo el Frontend con el Backend [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Uniendo-el-Frontend-con-el-Backend)]
+14. Segunda App[Portfolio] Modelos [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Segunda-App-%5BPortfolio%5D-Modelos)]
+15. Panel Administrador [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Panel-administrador)]
+16. Personalizando el administrador I - Nombres en español [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(1))]
+17. El patrón MVT: Modelo-Vista- Template [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/El-patr%C3%B3n-MVT:-Modelo-Vista-Template)]
+18. Template Tags como Filtros [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags-como-Filtros)]
+19. Relaciones en el Modelo [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Relaciones-en-el-Modelo)]
+20. Personalizando el administrador II - Filtros [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(2))]
+21. Creando Vistas con PK y agregando nombres específicos a Many to Many [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Creando-Vistas-con-PK-(primary-key))]
+22. Procesador de Contexto [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Procesador-de-Contexto)]
+23. Template Tags propios [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Template-Tags-propios)]
+24. Orden y edición directa de páginas [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Ordenaci%C3%B3n-y-edici%C3%B3n-directa-de-p%C3%A1ginas)]
+25. Personalizando el administrador III - Ckeditor [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(3)-%7C-CKEditor)]
+26. Formularios en Django [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Formularios-en-Django)]
+27. Enviando correos [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Enviar-Correos)]
+28. Personalizando el administrador IV - Gestión de Grupos y Usuarios [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Personalizando-el-administrador-(4)-Gesti%C3%B3n-de-Grupos-y-Usuarios)]
+29. CBV: Vistas Basadas en Clases [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases) ]
+* Documentación CBV [[ccbc](https://ccbv.co.uk/)]
 * Template View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases#cambiar-vistas-de-funciones-a-vistas-de-clases)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/base/#django.views.generic.base.TemplateView)]
 * List View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases#listview)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-display/#django.views.generic.list.ListView)]
 * Detail View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/CBV:-Class-Based-Views-%7C-Vistas-Basadas-en-Clases#detailview)][[django](https://docs.djangoproject.com/en/4.0/ref/class-based-views/generic-display/#django.views.generic.detail.DetailView)]
 30. Vista CRUD con CBV | Create View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Vista-CRUD-con-CBV-%7C-Create-View)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#django.views.generic.edit.CreateView)]
 31. Vista CRUD con CBV | Update View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Vista-CRUD-con-CBV-%7C-Update-View)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#django.views.generic.edit.UpdateView)]
 32. Vista CRUD con CBV | Delete View [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Vista-CRUD-con-CBV-%7C-Delete-View)][[django](https://docs.djangoproject.com/en/4.1/ref/class-based-views/generic-editing/#django.views.generic.edit.DeleteView)]
-33. Agregando formato a los formularios CBV [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Ckeditor-Widget-Custom-%7C-Formularios-con-Formato-CBV)
+33. Agregando formato a los formularios CBV [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Ckeditor-Widget-Custom-%7C-Formularios-con-Formato-CBV)]
 34. Mixin [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Mixin-de-Identificaci%C3%B3n)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/mixins/)]
 35. Decoradores [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Decoradores)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/intro/#decorating-class-based-views)]
 36. Registration | Login / Logout
@@ -50,5 +50,6 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Recuperaci%C3%B3n-de-Contrase%C3%B1a---Servidor-SMTP)]
 40. Registration | Perfil de Usuario [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Profle)]
 41. Registration | Editar email [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Editar-email)]
+42. Registration | Cambiar contraseña [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Cambiar-contrase%C3%B1a)]
 ## ANEXOS
-1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
+1. Añadir un logo en el Administrador [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)]
