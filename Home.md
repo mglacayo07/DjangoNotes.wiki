@@ -62,5 +62,6 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 50. TDD (1) Primeras pruebas [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/TDD-(1)-Primeras-pruebas)]
 51. TDD (2) Refactorización [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/TDD-(2)-Refatorizaci%C3%B3n)][[m2m_changed](https://docs.djangoproject.com/en/4.1/ref/signals/#m2m-changed)]
 52. TDD (3) Creando un Model Manager [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/TDD-(3)-Creando-un-Model-Manager)][[django](https://docs.djangoproject.com/en/4.1/topics/db/managers/)]
+53. Messenger: Urls, vistas y templates [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Messenger:-Urls,-vistas-y-templates)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)]
