@@ -41,7 +41,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 34. Mixin [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Mixin-de-Identificaci%C3%B3n)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/mixins/)]
 35. Decoradores [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Decoradores)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/intro/#decorating-class-based-views)]
 36. Registration | Login / Logout
-[[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Login---Logout)]
+[[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Login---Logout)] [[django defaul templates](https://github.com/django/django/tree/main/django/contrib/admin/templates/registration)]
 37. Registration | Registro de Usuarios
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Registro-de-Usuarios)]
 38. Registration | Email obligatorio
