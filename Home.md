@@ -44,5 +44,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Login---Logout)]
 37. Registration | Registro de Usuarios
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Registro-de-Usuarios)]
+38. Registration | Email obligatorio
+[[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Email-obligatorio)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
