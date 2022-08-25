@@ -53,5 +53,6 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 42. Registration | Cambiar contraseña [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Cambiar-contrase%C3%B1a)]
 43. Introducción a Signals o señales [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n-a-las-se%C3%B1ales-%7C-Signals)][[django](https://docs.djangoproject.com/en/4.1/topics/signals/)]
 44. Introducción a las prueba unitarias [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n-a-las-pruebas-unitarias)][[django](https://docs.djangoproject.com/en/4.1/topics/testing/overview/)]
+45. Almacenamiento de imagenes [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Almacenamiento-de-Imagenes)][[django](https://docs.djangoproject.com/en/4.1/ref/models/fields/#django.db.models.FileField.upload_to)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)]
