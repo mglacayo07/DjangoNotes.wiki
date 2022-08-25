@@ -51,3 +51,4 @@ class ThreadTestCase(TestCase):
             print("({}): {}".format(message.user, message.content))
 
 ```
+Siguiente parte [aquí](https://github.com/mglacayo07/DjangoNotes/wiki/TDD-(2)-Refatorizaci%C3%B3n)
