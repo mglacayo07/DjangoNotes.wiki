@@ -57,6 +57,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 46. Perfiles públicos [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Perfiles-p%C3%BAblicos)]
 47. Paginación de resultados ListView
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Paginaci%C3%B3n-de-resultados-ListView)][[django](https://docs.djangoproject.com/en/4.1/topics/pagination/)] [[bootstrap](https://getbootstrap.com/docs/4.0/components/pagination/)]
+48. Las 5 W [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Las-cinco-W)]
 
 
 ## ANEXOS
