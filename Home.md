@@ -42,5 +42,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 35. Decoradores [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Decoradores)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/intro/#decorating-class-based-views)]
 36. Registration | Login / Logout
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Login---Logout)]
+37. Registration | Registro de Usuarios
+[[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Registro-de-Usuarios)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
