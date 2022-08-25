@@ -46,7 +46,8 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Registro-de-Usuarios)]
 38. Registration | Email obligatorio
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Email-obligatorio)]
-39 Registration | Recuperación de Contraseña / Servidor SMTP de prueba
+39. Registration | Recuperación de Contraseña / Servidor SMTP de prueba
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Recuperaci%C3%B3n-de-Contrase%C3%B1a---Servidor-SMTP)]
+40. Registration | Perfil de Usuario [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Profle)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
