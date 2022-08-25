@@ -40,5 +40,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 33. Agregando formato a los formularios CBV [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Ckeditor-Widget-Custom-%7C-Formularios-con-Formato-CBV)
 34. Mixin [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Mixin-de-Identificaci%C3%B3n)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/mixins/)]
 35. Decoradores [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Decoradores)][[django](https://docs.djangoproject.com/en/4.1/topics/class-based-views/intro/#decorating-class-based-views)]
+36. Registration | Login / Logout
+[[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Registration-%7C-Login---Logout)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)
