@@ -60,6 +60,6 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 48. Las 5 W [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Las-cinco-W)]
 49. Creando un Messenger | Análisis y diseño [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Creando-un-Messenger)]
 50. TDD (1) Primeras pruebas [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/TDD-(1)-Primeras-pruebas)]
-51. TDD (2) Refactorización [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/TDD-(2)-Refatorizaci%C3%B3n)]
+51. TDD (2) Refactorización [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/TDD-(2)-Refatorizaci%C3%B3n)][[m2m_changed](https://docs.djangoproject.com/en/4.1/ref/signals/#m2m-changed)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)]
