@@ -7,8 +7,7 @@ Tipos de señales [[django](https://docs.djangoproject.com/en/4.1/topics/signals
 * `pre_delete` Justo antes de eliminar una instancia 
 * `post_delete` Justo después de eliminar una instancia 
 ## Definiendo una señal
-Se pueden crear en el models.py de nuestra app.
-1. Crear la señal. Utilizaremos un decorador para agregar la funcionalidad de se cree automáticamente la señal.
+Se pueden crear en el models.py de nuestra app. Para crear una señal utilizaremos un decorador para agregar la funcionalidad de se cree automáticamente la señal.
 ```python
 from django.db import models
 from django.contrib.auth.models import User
