@@ -34,7 +34,7 @@ if settings.DEBUG:
     from django.conf.urls.static import static
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 ```
-8. Creamos nuestro propio formulario en el forms.py de registration
+3. Creamos nuestro propio formulario en el forms.py de registration
 ```python
 from django import forms
 from django.contrib.auth.forms import UserCreationForm
@@ -55,7 +55,7 @@ class ProfileForm(forms.ModelForm):
         }
 
 ```
-3. Creamos un UpdateView en la app registration para editar el perfil en _views.py_
+4. Creamos un UpdateView en la app registration para editar el perfil en _views.py_
 ```python
 #...
 from django.views.generic.edit import UpdateView
@@ -78,7 +78,7 @@ class ProfileUpdate(UpdateView):
         return profile
 
 ```
-4. Creamos el template profile_form.html
+5. Creamos el template profile_form.html
 ```jinja2
 {% extends 'core/base.html' %}
 {% load static %}
@@ -117,8 +117,8 @@ class ProfileUpdate(UpdateView):
 {% endblock %}
 ```
 **IMPORTANTE** debemos poner en nuestro form `enctype="multipart/form-data"` para que pueda aceptar la imagen de vuelta y se pueda visualizar
-1. Agregamos a nuestra app la imagen que default en caso de que no haya una seleccionada en `registration/static/registration/img/no-avatar.png` descarga la imagen de [aquí](https://github.com/mglacayo07/DjangoNotes/blob/main/img/no-avatar.jpg)
-5. Configuramos la url en _views.py_ de la app
+6. Agregamos a nuestra app la imagen que default en caso de que no haya una seleccionada en `registration/static/registration/img/no-avatar.png` descarga la imagen de [aquí](https://github.com/mglacayo07/DjangoNotes/blob/main/img/no-avatar.jpg)
+7. Configuramos la url en _views.py_ de la app
 ```python
 from django.urls import path
 from .views import SingUpView, ProfileUpdate
@@ -128,14 +128,14 @@ urlpatterns = [
     path('profile/', ProfileUpdate.as_view(), name="profile")
 ]
 ```
-6. Si teniamos configurado el _LOGIN_REDIRECT_URL_ podemos comentarlo para que al iniciar sesión nos envie a 'profile' 
-7. Agregamos la liga a nuestro perfil en donde lo queramos
+8. Si teniamos configurado el _LOGIN_REDIRECT_URL_ podemos comentarlo para que al iniciar sesión nos envie a 'profile' 
+9. Agregamos la liga a nuestro perfil en donde lo queramos
 ```python
     <li class="nav-item">
         <a class="nav-link" href="{% url 'profile' %}">Perfil</a>
     </li>
 ```
-9. Migramos el modelo 
+10. Migramos el modelo 
 ```python
 python manage.py makemigrations registration
 python manage.py migrate registration
