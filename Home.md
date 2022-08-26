@@ -70,6 +70,11 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 ## Despliegue
 1. Documentación [Django](https://docs.djangoproject.com/en/4.1/howto/deployment/checklist/)
 2. Repositorios y controles de versiones [[github](https://github.com/)] [[gitlab](https://about.gitlab.com/)] [[bitbucket](https://bitbucket.org/product)]
+3. Tutoriales de despliegue
+* [Ubuntu 16.04](https://platzi.com/blog/llevar-django-a-produccion/)
+* [Heroku](https://devcenter.heroku.com/articles/deploying-python)
+* [Amazon WS](https://realpython.com/deploying-a-django-app-and-postgresql-to-aws-elastic-beanstalk/)
+* [Docker](https://blog.carlosmart.co/django-docker-configuration/)
 ## ANEXOS
 1. Añadir un logo en el Administrador [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)]
 2. Chuleta Git [aquí](https://github.com/mglacayo07/DjangoNotes/blob/main/Chuletas/Chuleta%2Bde%2BGit.pdf)
