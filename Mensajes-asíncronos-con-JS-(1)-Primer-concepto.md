@@ -1,1 +1,1 @@
-Mensajes asíncronos con JS (1) Primer concepto
+Siguiente capítulo [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Mensajes-as%C3%ADncronos-con-JS-(2)-Desarrollo)
