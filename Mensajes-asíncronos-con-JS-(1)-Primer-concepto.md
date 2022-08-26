@@ -31,16 +31,16 @@ messenger_patterns = ([
 ```
 3. Creamos la petición en JavaScript
 ```jinja2
-          <script>
-              var testBtn = document.getElementById("testBtn");
-              testBtn.addEventListener("click", function () {
-                  var content = "Esto es una prueba";
-                  const url = "{% url 'messenger:add' thread.pk %}" + "?content="+content;
-                  fetch(url).then(response => response.json()).then(function (data) {
-                      alert(data.created);
-                  })
-              })
-          </script>
+<script>
+    var testBtn = document.getElementById("testBtn");
+    testBtn.addEventListener("click", function () {
+        var content = "Esto es una prueba";
+        const url = "{% url 'messenger:add' thread.pk %}" + "?content="+content;
+        fetch(url).then(response => response.json()).then(function (data) {
+            alert(data.created);
+        })
+    })
+</script>
 ```
 
 
