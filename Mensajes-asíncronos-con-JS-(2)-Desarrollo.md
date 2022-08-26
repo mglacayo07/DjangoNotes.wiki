@@ -9,7 +9,7 @@
       var content = encodeURI(document.getElementById("content").value);
       if (content.length > 0){
          const url = "{% url 'messenger:add' thread.pk %}" + "?content="+content;
-         fetch(url).then(response => response.json()).then(function (data) {
+         fetch(url, {'credentials':'include'}).then(response => response.json()).then(function (data) {
             alert(data.created);
          })
       }
@@ -26,8 +26,24 @@
    })
 </script>
 ```
-**IMPORTANTE** Para codificar el contenido para que se pueda enviar correctamente el parámetro sin importar los & o caracteres que llegaran a existir utilizamos `encodeURIComponent`
-2. f
+**IMPORTANTE** Para codificar el contenido para que se pueda enviar correctamente el parámetro sin importar los & o caracteres que llegaran a existir utilizamos `encodeURIComponent`<br>
+**IMPORTANTE** fetch no envia por defecto las credenciales, es necesario decirle que las incluya por eso utilizamos el diccionario ``
+2. Procesemos el código en la vista.
+```python
+def add_message(request,pk):
+    json_response = {'created': False}
+    if request.user.is_authenticated:
+        content = request.GET.get('content', None)
+        if content:
+            thread = get_object_or_404(Thread, pk=pk)
+            message = Message.objects.create(user=request.user, content=content)
+            thread.messages.add(message)
+            json_response['created'] = True
+        else:
+            raise Http404("User is not authenticated")
+
+    return JsonResponse(json_response)
+```
 
 
 Siguiente capitulo [click aquí](https://github.com/mglacayo07/DjangoNotes/wiki/Mensajes-as%C3%ADncronos-con-JS-(3)-Detalles)
