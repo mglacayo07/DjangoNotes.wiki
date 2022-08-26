@@ -69,6 +69,10 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Mensajes-as%C3%ADncronos-con-JS-(3)-Detalles)] [[sending credentials](https://web.dev/introduction-to-fetch/#sending_credentials_with_a_fetch_request)]
 ## Despliegue
 1. Documentación [Django](https://docs.djangoproject.com/en/4.1/howto/deployment/checklist/)
-
+2. Repositorios y controles de versiones [[github](https://github.com/)] [[gitlab](https://about.gitlab.com/)] [[bitbucket](https://bitbucket.org/product)]
+3. 
 ## ANEXOS
 1. Añadir un logo en el Administrador [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)]
+2. Chuleta Git [aquí](https://github.com/mglacayo07/DjangoNotes/blob/main/Chuletas/Chuleta%2Bde%2BGit.pdf)
+3. Chuleta Django [aquí](https://github.com/mglacayo07/DjangoNotes/blob/main/Chuletas/Chuleta%2Bde%2BMercurytide.pdf)
+4. Chuleta Django Comandos[aquí](https://github.com/mglacayo07/DjangoNotes/blob/main/Chuletas/Chuleta%2Bde%2Bcomandos.pdf)
