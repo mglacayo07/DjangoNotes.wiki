@@ -26,7 +26,7 @@ from .views import ThreadList, ThreadDetail, add_message
 messenger_patterns = ([
     path('', ThreadList.as_view(), name="list"),
     path('thread/<int:pk>/', ThreadDetail.as_view(), name="detail"),
-    path('thread/<int:pk>/add/', add_message.as_view(), name="add"),
+    path('thread/<int:pk>/add/', add_message, name="add"),
 ], "messenger")
 ```
 3. Creamos la petición en JavaScript
