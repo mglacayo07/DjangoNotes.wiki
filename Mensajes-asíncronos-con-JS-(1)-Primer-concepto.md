@@ -31,6 +31,7 @@ messenger_patterns = ([
 ```
 3. Creamos la petición en JavaScript
 ```jinja2
+<button id="testBtn">Petición asíncrona de prueba</button>
 <script>
     var testBtn = document.getElementById("testBtn");
     testBtn.addEventListener("click", function () {
