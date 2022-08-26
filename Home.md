@@ -65,7 +65,7 @@ Todo el material son las notas personales tomadas del curso en Udemy Curso Prác
 53. Creando un Messenger | Urls, vistas y templates [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Creando-un-Messenger-%7C-Urls,-vistas-y-templates)]
 54. Mensajes asíncronos con JS (1) Primer concepto[[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Mensajes-as%C3%ADncronos-con-JS-(1)-Primer-concepto)] [[Fetch](https://developer.mozilla.org/es/docs/Web/API/Fetch_API/Using_Fetch)]
 55. Mensajes asíncronos con JS (2) Desarrollo [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Mensajes-as%C3%ADncronos-con-JS-(2)-Desarrollo)]
-56.Mensajes asíncronos con JS (3) Detalles
+56. Mensajes asíncronos con JS (3) Detalles
 [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Mensajes-as%C3%ADncronos-con-JS-(3)-Detalles)] [[sending credentials](https://web.dev/introduction-to-fetch/#sending_credentials_with_a_fetch_request)]
 ## ANEXOS
 1. Añadir un logo en el Administrador [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/A%C3%B1adir-un-logo-en-el-Administrador)]
