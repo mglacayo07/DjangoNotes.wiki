@@ -1,5 +1,8 @@
 # Wiki Django
 Todo el material son las notas personales tomadas del curso en Udemy Curso Práctico de Django: Desarrollo Web Backend con Python impartido por Héctor Costa Guzmán. Si quieres el contenido completo te recomiendo tomar el curso.
+# Ambientes
+Si quieres las instrucciones para clonar un proyecto a local, servidor de test o productivo las encontrarás aquí 
+[wiki de pasos](https://github.com/mglacayo07/DjangoNotes/wiki/Ambientes)
 # Tabla de contenido
 1. Introducción [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Introducci%C3%B3n)]
 2. Qué es Django [[wiki](https://github.com/mglacayo07/DjangoNotes/wiki/Qu%C3%A9-es-Django)]
